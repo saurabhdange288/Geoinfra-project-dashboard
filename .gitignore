@@ -1,0 +1,23 @@
+
+# Environment variables and secrets
+.env
+Backend/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# React / Node
+Frontend/node_modules/
+Frontend/dist/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+Frontend_old/
+Geoinfra project dashboard/
