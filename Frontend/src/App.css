@@ -31,13 +31,13 @@ body {
 }
 
 .header h1 {
-  font-size: 28px;
+  font-size: 38px;
   margin-bottom: 8px;
 }
 
 .header p {
   color: #cbd5e1;
-  font-size: 14px;
+  font-size: 20px;
 }
 
 /* SUMMARY CARDS */
@@ -64,7 +64,7 @@ body {
 
 .card h3 {
   color: #64748b;
-  font-size: 14px;
+  font-size: 22px;
   font-weight: 600;
   margin-bottom: 14px;
 }
@@ -84,7 +84,7 @@ body {
 }
 
 .report h2 {
-  font-size: 21px;
+  font-size: 25px;
   margin-bottom: 22px;
   color: #142b4a;
 }
@@ -108,7 +108,7 @@ thead {
 th {
   padding: 16px 12px;
   text-align: left;
-  font-size: 15px;
+  font-size: 22px;
   color: #475569;
   white-space: nowrap;
 }
@@ -116,7 +116,7 @@ th {
 td {
   padding: 16px 12px;
   border-bottom: 1px solid #e2e8f0;
-  font-size: 16px;
+  font-size: 20px;
 }
 
 tbody tr:hover {
